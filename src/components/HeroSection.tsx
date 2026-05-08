@@ -1,4 +1,5 @@
 import heroImg from "@/assets/hero-klcc.jpg";
+import heroVideo from "@/assets/VID-20260416-WA0007.mov";
 
 const HeroSection = () => {
   return (
@@ -17,6 +18,7 @@ const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+        <br /><br /><br /><br />
         <p className="text-gold tracking-[0.4em] uppercase text-sm font-body font-medium mb-6 animate-fade-in opacity-0">
           Kuala Lumpur City Centre
         </p>
@@ -54,6 +56,17 @@ const HeroSection = () => {
         <p className="text-muted-foreground text-xs tracking-widest uppercase animate-fade-in opacity-0" style={{ animationDelay: "1.2s" }}>
           Limited release &nbsp;·&nbsp; High-demand location
         </p>
+
+        <div className="mt-8 w-full max-w-3xl mx-auto animate-fade-up opacity-0" style={{ animationDelay: "1.4s" }}>
+          <video
+            src={heroVideo}
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="w-full rounded-sm object-cover"
+          />
+        </div>
       </div>
 
       {/* Scroll indicator */}
