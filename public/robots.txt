@@ -10,7 +10,15 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
-User-agent: *
+User-agent: LinkedInBot
 Allow: /
 
-Sitemap: https://divine-klcc.my/sitemap.xml
+User-agent: WhatsApp
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /node_modules/
+
+Sitemap: https://divine-klcc.junehomes.my/sitemap.xml

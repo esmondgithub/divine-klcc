@@ -8,11 +8,10 @@ import typeA1Img from "@/assets/type-a1.jpg";
 import typeB3Img from "@/assets/type-b3-dual-key.jpg";
 
 const unitTypes = [
-  { type: "Type A – A5", size: "507 – 522 sq ft", config: "Studio / 1 Bedroom" },
-  { type: "Type B – B6", size: "645 – 712 sq ft", config: "1+1 Bed / Dual-Key" },
-  { type: "Type C – C1", size: "971 – 974 sq ft", config: "2 Bedrooms" },
-  { type: "Type D", size: "1,306 sq ft", config: "3 Bedrooms" },
-  { type: "Type G", size: "7,620 sq ft", config: "Penthouse" },
+  { type: "Type A – A5", size: "502 – 540 sq ft", config: "Studio / 1 Bedroom" },
+  { type: "Type B – B6", size: "648 – 713 sq ft", config: "1+1 Bed / Dual-Key" },
+  { type: "Type C – C1", size: "982 – 991 sq ft", config: "2 Bedrooms" },
+  { type: "Type D", size: "1,319 sq ft", config: "3 Bedrooms" },  
 ];
 
 const finishes = [

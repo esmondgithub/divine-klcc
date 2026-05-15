@@ -1,0 +1,17 @@
+{
+  "name": "DIVINE KLCC",
+  "short_name": "Divine KLCC",
+  "description": "Luxury fully-furnished serviced residence 400m from Petronas Twin Towers — KLCC investment opportunity by June Homes Malaysia Property.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#b8954f",
+  "lang": "en-MY",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
