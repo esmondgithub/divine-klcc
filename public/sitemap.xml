@@ -2,10 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-  <!-- Homepage -->
   <url>
     <loc>https://divine-klcc.junehomes.my/</loc>
-    <lastmod>2026-05-11</lastmod>
+    <lastmod>2026-05-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,54 +12,6 @@
       <image:title>DIVINE KLCC — Luxury Serviced Residence in KLCC Kuala Lumpur</image:title>
       <image:caption>DIVINE KLCC luxury serviced residence 400m from Petronas Twin Towers</image:caption>
     </image:image>
-  </url>
-
-  <!-- Register / CTA -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#register</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Product / Unit Types -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#product</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Location -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#location</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Investment Analysis -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#investment</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Facilities -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#facilities</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Developer -->
-  <url>
-    <loc>https://divine-klcc.junehomes.my/#developer</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
 </urlset>
