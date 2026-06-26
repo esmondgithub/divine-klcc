@@ -7,12 +7,12 @@ const data = [
     title: "Capital Growth",
     description: "KLCC properties have shown consistent appreciation due to limited supply and sustained global demand.",
   },
-  {
-    icon: Wallet,
-    title: "Rental Yield",
-    stats: "5%–7%",
-    sub: "long-term rental · up to 10%+ short-term",
-  },
+  // {
+  //   icon: Wallet,
+  //   title: "Rental Yield",
+  //   stats: "5%–7%",
+  //   sub: "long-term rental · up to 10%+ short-term",
+  // },
   {
     icon: Users,
     title: "Tenant Demand",

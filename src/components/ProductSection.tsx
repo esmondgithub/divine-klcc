@@ -61,9 +61,10 @@ const ProductSection = () => {
           Crafted for{" "}
           <span className="text-gold-gradient">Modern Luxury Living</span>
         </h2>
-        <p className="text-champagne/70 text-lg font-body font-light text-center max-w-3xl mx-auto mb-16 leading-relaxed">
+        <br />
+        {/* <p className="text-champagne/70 text-lg font-body font-light text-center max-w-3xl mx-auto mb-16 leading-relaxed">
           Every unit is delivered <span className="text-gold font-medium">fully furnished</span> — move in with nothing but your luggage. Premium fittings, smart home features, and designer finishes come standard.
-        </p>
+        </p> */}
 
         {/* Show Unit - Full Width Hero */}
         <div className="overflow-hidden mb-12">
@@ -120,14 +121,14 @@ const ProductSection = () => {
         </div>
 
         {/* Kitchen Cabinet Image */}
-        <div className="overflow-hidden mb-6">
+        {/* <div className="overflow-hidden mb-6">
           <img src={kitchenImg} alt="Hassle-free move in with fully fitted Signature kitchen and premium cabinet specifications" loading="lazy" width={1920} height={1080} className="w-full h-auto object-cover" />
-        </div>
+        </div> */}
 
         {/* Finishes & Smart Features side by side */}
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Premium Finishes */}
-          <div className="border border-border p-8">
+          {/* <div className="border border-border p-8">
             <div className="flex items-center gap-3 mb-6">
               <Wrench className="w-5 h-5 text-gold" />
               <p className="text-gold tracking-[0.2em] uppercase text-xs font-body">
@@ -142,10 +143,10 @@ const ProductSection = () => {
                 </div>
               ))}
             </div>
-          </div>
+          </div> */}
 
           {/* Smart Features */}
-          <div className="border border-border p-8">
+          {/* <div className="border border-border p-8">
             <div className="flex items-center gap-3 mb-6">
               <Cpu className="w-5 h-5 text-gold" />
               <p className="text-gold tracking-[0.2em] uppercase text-xs font-body">
@@ -160,7 +161,7 @@ const ProductSection = () => {
                 </div>
               ))}
             </div>
-          </div>
+          </div> */}
         </div>
 
         {/* Project Details */}

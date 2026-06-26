@@ -31,7 +31,7 @@ const insights = [
 const additionalStats = [
   { value: "7th", label: "Global Retirement Index 2025", source: "International Living" },
   { value: "73%", label: "Jump in International Arrivals", source: "The Star, 2024" },
-  { value: "68%", label: "Malaysians Prefer Short-Stay Rentals", source: "The Edge, 2022" },
+  // { value: "68%", label: "Malaysians Prefer Short-Stay Rentals", source: "The Edge, 2022" },
   { value: "61M+", label: "Domestic Visitors to KL & Selangor", source: "Selangor Journal, 2025" },
 ];
 

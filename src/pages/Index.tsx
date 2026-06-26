@@ -29,14 +29,14 @@ const Index = () => {
       <LocationSection />
       <FacilitiesSection />
       <ProductSection />
-      <MapleReserveSection />
+      {/* <MapleReserveSection /> */}
       <InvestmentSection />
       <MarketDataSection />
       <SurveySection />
       <ScarcitySection />
       <LifestyleSection />
       <InvestorSection />
-      <CountdownTimer />
+      {/* <CountdownTimer /> */}
       <CTASection />
       <Footer />
       <WhatsAppButton />

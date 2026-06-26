@@ -13,17 +13,17 @@ const surveyData = [
     icon: TrendingUp,
     source: "NAPIC & PropertyGuru Market Data",
   },
-  {
-    category: "Average Rental Yield",
-    items: [
-      { label: "KLCC Premium", value: "6–8%", highlight: true },
-      { label: "KL City Centre (avg)", value: "4–5%" },
-      { label: "Suburban KL", value: "3–4%" },
-      { label: "Penang / JB", value: "3–3.5%" },
-    ],
-    icon: BarChart3,
-    source: "iProperty & EdgeProp Rental Index 2024",
-  },
+  // {
+  //   category: "Average Rental Yield",
+  //   items: [
+  //     { label: "KLCC Premium", value: "6–8%", highlight: true },
+  //     { label: "KL City Centre (avg)", value: "4–5%" },
+  //     { label: "Suburban KL", value: "3–4%" },
+  //     { label: "Penang / JB", value: "3–3.5%" },
+  //   ],
+  //   icon: BarChart3,
+  //   source: "iProperty & EdgeProp Rental Index 2024",
+  // },
   {
     category: "Foreign Buyer Demand",
     items: [
